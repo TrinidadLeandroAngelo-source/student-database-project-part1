@@ -80,3 +80,4 @@ psql --username=freecodecamp --dbname=students
 ./insert_data.sh
 psql --username=freecodecamp --dbname=students
 ls --color=auto
+rm students_test.csv
