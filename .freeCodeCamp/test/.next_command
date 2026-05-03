@@ -56,3 +56,4 @@ cp courses.csv courses_test.csv
 SELECT courses.csv courses_test.csv insert_data.sh students.csv FROM majors
 --psql --username=freecodecamp --dbname=students
 psql --username=freecodecamp --dbname=students
+./insert_data.sh
